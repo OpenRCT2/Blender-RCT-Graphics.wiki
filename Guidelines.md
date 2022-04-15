@@ -10,6 +10,6 @@
 - Any texture should have Interpolation enabled with either the FELINE or Area filter for more detail.
 - Disable mipmapping on textures for crisper textures.
 
-## Anti-Aliasing
+### Anti-Aliasing
 
 - Consider [this research](https://github.com/OpenRCT2/OpenGraphics/wiki/Anti-Aliasing) to decide on the best settings.
