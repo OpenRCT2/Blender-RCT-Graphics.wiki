@@ -12,4 +12,4 @@
 
 ## Anti-Aliasing
 
-- Consider this research to decide on the best settings: https://github.com/OpenRCT2/OpenGraphics/wiki/Anti-Aliasing
+- Consider [this research](https://github.com/OpenRCT2/OpenGraphics/wiki/Anti-Aliasing) to decide on the best settings.
