@@ -6,6 +6,8 @@ Path to the object folder in the OpenRCT2 application folder. This path is only 
 
 # RCT Graphics Helper Panel
 
+Besides the global preferences in the add-on panel, most settings are found in the render properties tab.
+
 ## Initialize / Repair
 
 Clicking this button creates and/or overwrites objects, materials, and settings in the scene. These are requirements for the add-on to function properly. If you find that the add-on no longer creates correct results it may be worth re-initialize.
