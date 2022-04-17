@@ -20,3 +20,8 @@
 ### Anti-Aliasing
 
 - Consider [this research](https://github.com/OpenRCT2/OpenGraphics/wiki/Anti-Aliasing) to decide on the best settings.
+
+### Object.json
+
+- To create your own object.json file, consider checking out the json of an existing vanilla object for reference in `OpenRCT2/data/object/rct2/`.
+- The JSON format is described in more detail on the Open-Graphics repo: https://github.com/OpenRCT2/OpenGraphics/wiki/OpenRCT2-JSON-Objects
