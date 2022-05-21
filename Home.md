@@ -1,5 +1,5 @@
 Welcome to the wiki!
 
-[#Documentation](https://github.com/oli414/Blender-RCT-Graphics/wiki/Documentation)
+#[Documentation](https://github.com/oli414/Blender-RCT-Graphics/wiki/Documentation)
 
-[#Guidelines](https://github.com/oli414/Blender-RCT-Graphics/wiki/Guidelines)
+#[Guidelines](https://github.com/oli414/Blender-RCT-Graphics/wiki/Guidelines)
