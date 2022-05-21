@@ -152,14 +152,22 @@ It's advisable to save before rendering.
 
 Prior to clicking render you can click Window > Toggle System Console to see a command prompt with progress information.
 
-### Write to Object JSON
+#### Generate GX (optimized sprite file)
 
-Inserts the image list in an object.json file in the output directory.
+Requires the Sprite Compiler. Check the prerequisites in the Readme for more details.
+
+Packages the generated sprites into a GX file. This GX file is used for the OpenGraphics workflow, but is also used by the .parkobj generation for a smaller file size and faster object loading times.
+
+#### Generate the asset pack file
+
+Requires the OpenGraphics repository and Node.js. Check the prerequisites in the Readme for more details.
+
+This option is strictly for the OpenGraphics workflow. With this option enabled an asset pack file is generated using the OpenGraphics build process.
+
+With the "Copy to OpenRCT2" option the .parkap file is copied to `OpenRCT2/assetpack/` so that you can test out the asset pack in game.
 
 #### Generate .parkobj File
 
 Creates a .parkobj file from the resulting object.json, and image files.
 
-#### Copy to OpenRCT2
-
-Uses the *OpenRCT2 Object Folder* preference to copy the generated .parkobj file to the OpenRCT2 object directory to more quickly see the object in game.
+With the "Copy to OpenRCT2" option the .parkobj is copied to `OpenRCT2/object/`. Uses the *OpenRCT2 Object Folder* preference to copy the generated .parkobj file to the OpenRCT2 object directory to more quickly see the object in game.
