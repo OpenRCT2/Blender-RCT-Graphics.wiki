@@ -152,6 +152,8 @@ It's advisable to save before rendering.
 
 Prior to clicking render you can click Window > Toggle System Console to see a command prompt with progress information.
 
+***
+
 #### Generate GX (optimized sprite file)
 
 Requires the Sprite Compiler. Check the prerequisites in the Readme for more details.
