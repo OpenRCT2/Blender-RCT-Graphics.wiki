@@ -60,6 +60,8 @@ When this setting is enabled to object will blend with the background on the edg
 
 Forces the final silhouette of the sprite to remain the same as it would have been if anti-aliasing was disabled.
 
+***
+
 ## Dither Palette
 
 The palette option allows you to better control the colors that the dithering algorithm uses for the dithered sprite. Each option will automatically add the colors required to fulfill the *Recolorables* option. This will also cause the colors needed for the recolorable sections to not be available to materials with a Material Pass Index of 0.
@@ -82,6 +84,8 @@ This palette only contains the white to black (Black) color group, and the extra
 ### Custom
 
 Allows you to select the individual color groups to include in the palette.
+
+***
 
 ## Object Types
 
@@ -116,6 +120,29 @@ This uses 3 frames on the timeline. If animation frames are already specified fo
 
 Used in rides that remain inverted for an extended period of time. Like the multi-dimension coaster, flying coaster, and lay-down coaster which do not have an up or down.
 This nearly doubles the render time. Use with caution.
+
+### Walls
+
+By default, walls are only rendered from 2 angles unless the "double-sided" checkbox is ticked.
+
+The front of the wall should align with Y=0, the back of the wall is in +Y. Place the backside of the wall at Y=0.1 for the most consistent results.
+
+#### Sloped
+
+Sloped walls use animation frames for the sloped variants. Frame 0 is the frame for a wall that sits on a flat surface. From the perspective of the camera, on frame 1, the right side of the wall should be lifted. On frame 2 the left side should be lifted. 
+
+#### Double-sided
+
+The wall is rendered from 4 angles instead of 2.
+
+#### Doorway
+
+A doorway cannot be sloped, or double-sided.
+Doorways are walls that can be placed on certain types of track. When a vehicles passes through it an animation is played.
+
+The animation consists of 6 frames. In frame 0 the doorway should be closed, and in frame 5 the door should be opened. The frames from 1 to 4 are used to transition between the closed and open state.
+
+***
 
 ### Render
 
