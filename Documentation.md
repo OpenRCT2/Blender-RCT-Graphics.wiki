@@ -137,7 +137,7 @@ The wall is rendered from 4 angles instead of 2.
 
 #### Doorway
 
-A doorway cannot be sloped, or double-sided.
+A doorway cannot be sloped, or double-sided. Doorways are always rendered for 4 angles.
 Doorways are walls that can be placed on certain types of track. When a vehicles passes through it an animation is played.
 
 The animation consists of 6 frames. In frame 0 the doorway should be closed, and in frame 5 the door should be opened. The frames from 1 to 4 are used to transition between the closed and open state.
