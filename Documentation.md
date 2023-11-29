@@ -127,6 +127,8 @@ By default, walls are only rendered from 2 angles unless the "double-sided" chec
 
 The front of the wall should align with Y=0, the back of the wall is in +Y. Place the backside of the wall at Y=0.1 for the most consistent results.
 
+![image](https://github.com/oli414/Blender-RCT-Graphics/assets/2348094/22e975eb-cbbe-4807-81d8-a29589c1c14b)
+
 #### Sloped
 
 Sloped walls use animation frames for the sloped variants. Frame 0 is the frame for a wall that sits on a flat surface. From the perspective of the camera, on frame 1, the right side of the wall should be lifted. On frame 2 the left side should be lifted. 
